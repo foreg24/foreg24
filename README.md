@@ -31,13 +31,13 @@ Construyo productos web, de datos e inteligencia artificial para problemas reale
 
 <p align="center">
   <picture>
-    <source media="(prefers-color-scheme: dark)" srcset="https://skillicons.dev/icons?i=ts,js,py,kotlin,html,css,react,nextjs,tailwind,vite,nodejs&theme=dark&perline=11">
-    <img alt="TypeScript, JavaScript, Python, Kotlin, HTML, CSS, React, Next.js, Tailwind, Vite, Node.js" src="https://skillicons.dev/icons?i=ts,js,py,kotlin,html,css,react,nextjs,tailwind,vite,nodejs&theme=light&perline=11">
+    <source media="(prefers-color-scheme: dark)" srcset="https://skillicons.dev/icons?i=ts%2Cjs%2Cpy%2Ckotlin%2Chtml%2Ccss%2Creact%2Cnextjs%2Ctailwind%2Cvite%2Cnodejs&theme=dark&perline=11">
+    <img alt="TypeScript, JavaScript, Python, Kotlin, HTML, CSS, React, Next.js, Tailwind, Vite, Node.js" src="https://skillicons.dev/icons?i=ts%2Cjs%2Cpy%2Ckotlin%2Chtml%2Ccss%2Creact%2Cnextjs%2Ctailwind%2Cvite%2Cnodejs&theme=light&perline=11">
   </picture>
   <br><br>
   <picture>
-    <source media="(prefers-color-scheme: dark)" srcset="https://skillicons.dev/icons?i=express,fastapi,firebase,supabase,sqlite,redis,docker,git,vercel,androidstudio,figma&theme=dark&perline=11">
-    <img alt="Express, FastAPI, Firebase, Supabase, SQLite, Redis, Docker, Git, Vercel, Android Studio, Figma" src="https://skillicons.dev/icons?i=express,fastapi,firebase,supabase,sqlite,redis,docker,git,vercel,androidstudio,figma&theme=light&perline=11">
+    <source media="(prefers-color-scheme: dark)" srcset="https://skillicons.dev/icons?i=express%2Cfastapi%2Cfirebase%2Csupabase%2Csqlite%2Credis%2Cdocker%2Cgit%2Cvercel%2Candroidstudio%2Cfigma&theme=dark&perline=11">
+    <img alt="Express, FastAPI, Firebase, Supabase, SQLite, Redis, Docker, Git, Vercel, Android Studio, Figma" src="https://skillicons.dev/icons?i=express%2Cfastapi%2Cfirebase%2Csupabase%2Csqlite%2Credis%2Cdocker%2Cgit%2Cvercel%2Candroidstudio%2Cfigma&theme=light&perline=11">
   </picture>
 </p>
 
