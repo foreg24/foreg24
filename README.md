@@ -22,7 +22,7 @@ Construyo productos web, de datos e inteligencia artificial para problemas reale
   <img alt="Mi perfil escrito como código TypeScript" src="assets/light/code.svg" width="100%">
 </picture>
 
-<br><br>
+<br>
 
 <picture>
   <source media="(prefers-color-scheme: dark)" srcset="assets/dark/stats-logros.svg">
@@ -31,12 +31,7 @@ Construyo productos web, de datos e inteligencia artificial para problemas reale
 
 <br>
 
-## Habilidades
-
-<picture>
-  <source media="(prefers-color-scheme: dark)" srcset="assets/images/skills-dark.png">
-  <img alt="Web, datos, IA, seguridad y móvil" src="assets/images/skills-light.png" width="100%">
-</picture>
+### Habilidades
 
 <details>
 <summary><b>Web full stack</b> &nbsp;·&nbsp; Next.js · React · TypeScript · Node.js · Express · Tailwind</summary>
@@ -80,32 +75,21 @@ App Android nativa con widgets de pantalla de inicio y notificaciones push, cone
 
 <br>
 
-## Stack
+### Stack
 
-<p align="center">
-  <picture>
-    <source media="(prefers-color-scheme: dark)" srcset="https://skillicons.dev/icons?i=ts%2Cjs%2Cpy%2Ckotlin%2Chtml%2Ccss%2Creact%2Cnextjs%2Ctailwind%2Cvite%2Cnodejs&theme=dark&perline=11">
-    <img alt="TypeScript, JavaScript, Python, Kotlin, HTML, CSS, React, Next.js, Tailwind, Vite, Node.js" src="https://skillicons.dev/icons?i=ts%2Cjs%2Cpy%2Ckotlin%2Chtml%2Ccss%2Creact%2Cnextjs%2Ctailwind%2Cvite%2Cnodejs&theme=light&perline=11">
-  </picture>
-  <br><br>
-  <picture>
-    <source media="(prefers-color-scheme: dark)" srcset="https://skillicons.dev/icons?i=express%2Cfastapi%2Cfirebase%2Csupabase%2Csqlite%2Credis%2Cdocker%2Cgit%2Cvercel%2Candroidstudio%2Cfigma&theme=dark&perline=11">
-    <img alt="Express, FastAPI, Firebase, Supabase, SQLite, Redis, Docker, Git, Vercel, Android Studio, Figma" src="https://skillicons.dev/icons?i=express%2Cfastapi%2Cfirebase%2Csupabase%2Csqlite%2Credis%2Cdocker%2Cgit%2Cvercel%2Candroidstudio%2Cfigma&theme=light&perline=11">
-  </picture>
-</p>
+<picture>
+  <source media="(prefers-color-scheme: dark)" srcset="assets/dark/stack.svg">
+  <img alt="TypeScript, JavaScript, Python, Kotlin, React, Next.js, Node.js, Tailwind CSS, FastAPI, Firebase, Docker, Git" src="assets/light/stack.svg" width="100%">
+</picture>
 
 <br>
 
-## Actividad
+### Actividad
 
 <p align="center">
   <picture>
     <source media="(prefers-color-scheme: dark)" srcset="profile/streak-dark.svg">
-    <img alt="Racha de contribuciones" src="profile/streak-light.svg" width="49%">
-  </picture>
-  <picture>
-    <source media="(prefers-color-scheme: dark)" srcset="profile/langs-dark.svg">
-    <img alt="Lenguajes más usados" src="profile/langs-light.svg" width="49%">
+    <img alt="Racha de contribuciones" src="profile/streak-light.svg" width="62%">
   </picture>
 </p>
 
@@ -118,7 +102,7 @@ App Android nativa con widgets de pantalla de inicio y notificaciones push, cone
 
 <br>
 
-## Hablemos
+### Hablemos
 
 <picture>
   <source media="(prefers-color-scheme: dark)" srcset="assets/dark/cta.svg">
