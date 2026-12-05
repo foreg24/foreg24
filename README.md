@@ -21,7 +21,7 @@ Next.js · React · TypeScript · Node.js · Express · Tailwind CSS · Vercel\
 
 **Ciencia de datos y mapas**\
 Python · FastAPI · DuckDB · pandas · LightGBM · MapLibre · ECharts\
-↳ Demostrado en Flarelet, NASA Space Apps Challenge 2026: calendario de incendios a partir de más de 20 años de datos satelitales de la NASA, con calibración entre sensores y alertas tempranas.
+↳ Demostrado en [Flarelet](https://github.com/foreg24/flarelet), NASA Space Apps Challenge 2026: calendario de incendios a partir de más de 20 años de datos satelitales de la NASA, con calibración entre sensores y alertas tempranas.
 
 **Inteligencia artificial aplicada**\
 Groq · Modelos de visión · Motores probabilísticos · Chatbots\
