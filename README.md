@@ -18,15 +18,15 @@ Construyo productos web, de datos e inteligencia artificial para problemas reale
 <br>
 
 <picture>
-  <source media="(prefers-color-scheme: dark)" srcset="assets/dark/code.svg">
-  <img alt="Mi perfil escrito como código TypeScript" src="assets/light/code.svg" width="100%">
+  <source media="(prefers-color-scheme: dark)" srcset="assets/dark/consola.svg">
+  <img alt="Mi perfil escrito como código TypeScript" src="assets/light/consola.svg" width="100%">
 </picture>
 
 <br><br>
 
 <picture>
-  <source media="(prefers-color-scheme: dark)" srcset="assets/dark/stats-logros.svg">
-  <img alt="20+ años de datos satelitales de la NASA analizados · 115 órdenes de invertebrados en una clave con IA · 5 fuentes de evidencia en un solo motor de IA" src="assets/light/stats-logros.svg" width="100%">
+  <source media="(prefers-color-scheme: dark)" srcset="assets/dark/logros.svg">
+  <img alt="20+ años de datos satelitales de la NASA analizados · 115 órdenes de invertebrados en una clave con IA · 5 fuentes de evidencia en un solo motor de IA" src="assets/light/logros.svg" width="100%">
 </picture>
 
 <br>
