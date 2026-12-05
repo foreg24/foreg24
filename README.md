@@ -3,44 +3,81 @@
   <img alt="Jesús David Forero Sánchez — Estudiante de Ingeniería de Software · USCO" src="assets/images/header-light.png" width="100%">
 </picture>
 
-### Sobre mí
+<br>
 
 Estudiante de Ingeniería de Software en la Universidad Surcolombiana, en Neiva.\
-Construyo software para problemas reales: de un banco de alimentos a datos satelitales de la NASA.
+Construyo productos web, de datos e inteligencia artificial para problemas reales.
 
-### Habilidades
+<br>
+
+## Habilidades
 
 <picture>
   <source media="(prefers-color-scheme: dark)" srcset="assets/images/skills-dark.png">
-  <img alt="Desarrollo, arquitectura, diseño y bases de datos" src="assets/images/skills-light.png" width="100%">
+  <img alt="Web, datos, IA, seguridad y móvil" src="assets/images/skills-light.png" width="100%">
 </picture>
 
-**Desarrollo web full stack**\
-Next.js · React · TypeScript · Node.js · Express · Tailwind CSS · Vercel\
-↳ Demostrado en la plataforma del Banco Diocesano de Alimentos de Neiva (privado): sitio público y panel administrativo con roles para gestionar beneficiarios, donaciones y voluntarios. También en [BiomorfIA](https://github.com/foreg24/Biosoftware) y [Trankas](https://github.com/foreg24/residuos).
+| Área | Lo que domino | Dónde lo apliqué |
+| :-- | :-- | :-- |
+| **Web full stack** | Next.js · React · TypeScript · Node.js · Express · Tailwind | Banco de Alimentos de Neiva · [BiomorfIA](https://github.com/foreg24/Biosoftware) · [Trankas](https://github.com/foreg24/residuos) |
+| **Datos** | Python · FastAPI · DuckDB · pandas · LightGBM · MapLibre | [Flarelet](https://github.com/foreg24/flarelet) · NASA Space Apps 2026 |
+| **IA aplicada** | Groq · Visión por computador · Modelos probabilísticos | [BiomorfIA](https://github.com/foreg24/Biosoftware) · Chatbot del Banco de Alimentos |
+| **Seguridad** | Firebase Auth · OAuth 2.0 · JWT · Reglas de Firestore | [Trankas](https://github.com/foreg24/residuos) · Inventario del Banco de Alimentos |
+| **Móvil** | Android · Kotlin · Widgets · Notificaciones push | App personal |
 
-**Ciencia de datos y mapas**\
-Python · FastAPI · DuckDB · pandas · LightGBM · MapLibre · ECharts\
-↳ Demostrado en [Flarelet](https://github.com/foreg24/flarelet), NASA Space Apps Challenge 2026: calendario de incendios a partir de más de 20 años de datos satelitales de la NASA, con calibración entre sensores y alertas tempranas.
+<br>
 
-**Inteligencia artificial aplicada**\
-Groq · Modelos de visión · Motores probabilísticos · Chatbots\
-↳ Demostrado en [BiomorfIA](https://github.com/foreg24/Biosoftware): identifica invertebrados de Colombia combinando una clave dicotómica, rasgos morfológicos y visión por computador.
+## Stack
 
-**Bases de datos y seguridad**\
-Firebase · Firestore · SQLite · Redis · OAuth 2.0 · JWT · Docker\
-↳ Demostrado en el sistema de inventario del Banco Diocesano (privado), con reglas de seguridad verificadas por pruebas automáticas, y en [Trankas](https://github.com/foreg24/residuos), con inicio de sesión con Google y Apple.
+<p align="center">
+  <picture>
+    <source media="(prefers-color-scheme: dark)" srcset="https://skillicons.dev/icons?i=ts,js,py,kotlin,html,css,react,nextjs,tailwind,vite,nodejs&theme=dark&perline=11">
+    <img alt="TypeScript, JavaScript, Python, Kotlin, HTML, CSS, React, Next.js, Tailwind, Vite, Node.js" src="https://skillicons.dev/icons?i=ts,js,py,kotlin,html,css,react,nextjs,tailwind,vite,nodejs&theme=light&perline=11">
+  </picture>
+  <br><br>
+  <picture>
+    <source media="(prefers-color-scheme: dark)" srcset="https://skillicons.dev/icons?i=express,fastapi,firebase,supabase,sqlite,redis,docker,git,vercel,androidstudio,figma&theme=dark&perline=11">
+    <img alt="Express, FastAPI, Firebase, Supabase, SQLite, Redis, Docker, Git, Vercel, Android Studio, Figma" src="https://skillicons.dev/icons?i=express,fastapi,firebase,supabase,sqlite,redis,docker,git,vercel,androidstudio,figma&theme=light&perline=11">
+  </picture>
+</p>
 
-**Desarrollo móvil**\
-Android · Kotlin · Widgets · Notificaciones push\
-↳ Demostrado en un proyecto personal (privado): app Android con widgets de pantalla de inicio, conectada a una web app en Next.js.
+<br>
 
-### Ahora mismo
+## Actividad
+
+<p align="center">
+  <picture>
+    <source media="(prefers-color-scheme: dark)" srcset="profile/streak-dark.svg">
+    <img alt="Racha de contribuciones" src="profile/streak-light.svg" width="49%">
+  </picture>
+  <picture>
+    <source media="(prefers-color-scheme: dark)" srcset="profile/stats-dark.svg">
+    <img alt="Estadísticas de GitHub" src="profile/stats-light.svg" width="49%">
+  </picture>
+</p>
+
+<p align="center">
+  <picture>
+    <source media="(prefers-color-scheme: dark)" srcset="profile/langs-dark.svg">
+    <img alt="Lenguajes más usados" src="profile/langs-light.svg" width="60%">
+  </picture>
+</p>
+
+<p align="center">
+  <picture>
+    <source media="(prefers-color-scheme: dark)" srcset="profile/snake-dark.svg">
+    <img alt="Serpiente recorriendo el gráfico de contribuciones" src="profile/snake-light.svg" width="100%">
+  </picture>
+</p>
+
+<br>
+
+## Ahora mismo
 
 Construyendo mi portafolio web.
 
 <!--
-### Contacto
+## Contacto
 
 [Portafolio](URL) · [LinkedIn](URL) · [Email](mailto:CORREO)
 -->
