@@ -7,6 +7,7 @@
   <a href="#habilidades"><picture><source media="(prefers-color-scheme: dark)" srcset="assets/dark/nav-habilidades.svg"><img alt="Habilidades" src="assets/light/nav-habilidades.svg" height="40"></picture></a>
   <a href="#stack"><picture><source media="(prefers-color-scheme: dark)" srcset="assets/dark/nav-stack.svg"><img alt="Stack" src="assets/light/nav-stack.svg" height="40"></picture></a>
   <a href="#actividad"><picture><source media="(prefers-color-scheme: dark)" srcset="assets/dark/nav-actividad.svg"><img alt="Actividad" src="assets/light/nav-actividad.svg" height="40"></picture></a>
+  <a href="https://jesusforero.is-a.dev"><picture><source media="(prefers-color-scheme: dark)" srcset="assets/dark/nav-portafolio.svg"><img alt="Portafolio" src="assets/light/nav-portafolio.svg" height="40"></picture></a>
   <a href="#hablemos"><picture><source media="(prefers-color-scheme: dark)" srcset="assets/dark/nav-hablemos.svg"><img alt="Hablemos" src="assets/light/nav-hablemos.svg" height="40"></picture></a>
 </p>
 
@@ -128,9 +129,11 @@ App Android nativa con widgets de pantalla de inicio y notificaciones push, cone
 <p align="center">
   <a href="https://github.com/foreg24"><picture><source media="(prefers-color-scheme: dark)" srcset="assets/dark/btn-follow.svg"><img alt="Sígueme en GitHub" src="assets/light/btn-follow.svg" height="46"></picture></a>
   &nbsp;
+  <a href="https://jesusforero.is-a.dev"><picture><source media="(prefers-color-scheme: dark)" srcset="assets/dark/btn-portafolio.svg"><img alt="Visita mi portafolio" src="assets/light/btn-portafolio.svg" height="46"></picture></a>
+  &nbsp;
   <a href="https://www.linkedin.com/in/jesusdforero240608"><picture><source media="(prefers-color-scheme: dark)" srcset="assets/dark/btn-linkedin.svg"><img alt="Conectemos en LinkedIn" src="assets/light/btn-linkedin.svg" height="46"></picture></a>
 </p>
 
-<!--
-Contacto pendiente: Portafolio y correo (is-a.dev).
--->
+<p align="center">
+  <a href="https://jesusforero.is-a.dev">Portafolio</a> · <a href="https://www.linkedin.com/in/jesusdforero240608">LinkedIn</a> · <a href="mailto:contacto@jesusforero.is-a.dev">Email</a>
+</p>
